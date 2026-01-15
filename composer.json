@@ -1,0 +1,26 @@
+{
+  "name": "eightynine/filament-subscription",
+  "version": "0.1.0",
+  "description": "Tenant subscriptions, entitlements, usage tracking, and billing (Paddle + Tanzania custom providers) for Filament v4.",
+  "type": "library",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.4",
+    "laravel/framework": "^12.0",
+    "filament/filament": "^4.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Eightynine\\FilamentSubscription\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Eightynine\\FilamentSubscription\\FilamentSubscriptionServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
