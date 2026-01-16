@@ -1,6 +1,5 @@
 {
   "name": "eightynine/filament-subscription",
-  "version": "0.1.0",
   "description": "Tenant subscriptions, entitlements, usage tracking, and billing (Paddle + Tanzania custom providers) for Filament v4.",
   "type": "library",
   "license": "proprietary",
